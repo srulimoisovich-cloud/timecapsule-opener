@@ -1,0 +1,15 @@
+{
+  "name": "timecapsule-opener",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TimeCapsule LR7 Lambda (timecapsule-opener), Node.js 22 (ESM)",
+  "type": "module",
+  "main": "index.mjs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "postgres": "3.4.9"
+  }
+}
